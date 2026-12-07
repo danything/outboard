@@ -7,7 +7,7 @@
       "devDependencies": {
         "@types/bun": "1.4.5",
         "@types/react": "19.3.3",
-        "circuit-json": "0.0.566",
+        "circuit-json": "0.0.567",
         "oxlint": "1.96.0",
         "replicad": "1.2.1",
         "replicad-opencascadejs": "1.2.1",
@@ -286,7 +286,7 @@
 
     "calculate-packing": ["calculate-packing@0.0.90", "", { "peerDependencies": { "@tscircuit/circuit-json-util": "*", "typescript": "^5" } }, "sha512-DcmNPrTrUtrDyGVGD6EBN/WnR9/Eln21OnXC58bGnWS/3LCu4jjV68AW0BUVIJ8El6SUUkBbhJ4jEPvzGmg6Jg=="],
 
-    "circuit-json": ["circuit-json@0.0.566", "", { "peerDependencies": { "format-si-unit": "*" } }, "sha512-mAT0BfAQtg6sRN77QVKQM4lA8VFDii/vnMFXtVNCSkTjYry2Pj0hPQZEom48yWYjRsiSlDLRbm556ar/TYcKdg=="],
+    "circuit-json": ["circuit-json@0.0.567", "", { "peerDependencies": { "format-si-unit": "*" } }, "sha512-VUZFNb4WDFnGpg/jtXiCGIS/IKHFEUUEhrOlgS7R7eOwZJdlqEu/tvwI/j+3ZZ1Q1DyeaM1CAVYxSZdwu9fvXQ=="],
 
     "circuit-json-to-bpc": ["circuit-json-to-bpc@0.0.13", "", { "peerDependencies": { "bpc-graph": "*", "circuit-json": "*", "typescript": "^5" } }, "sha512-3wSMtPa6tJkiBQN4tsm7f0Mb7Wp90X2c8dNbULoDVE4mGGoFqP1DXqBlyvvZZl+4SjqznzQQ0EioLe2SCQTOcg=="],
 
