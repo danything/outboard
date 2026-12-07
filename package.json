@@ -14,7 +14,7 @@
   "devDependencies": {
     "@types/bun": "1.4.5",
     "@types/react": "19.3.3",
-    "circuit-json": "0.0.566",
+    "circuit-json": "0.0.567",
     "oxlint": "1.96.0",
     "replicad": "1.2.1",
     "replicad-opencascadejs": "1.2.1",
