@@ -9,7 +9,7 @@
         "@types/react": "19.3.3",
         "circuit-json": "0.0.567",
         "oxlint": "1.97.0",
-        "replicad": "1.2.1",
+        "replicad": "1.2.2",
         "replicad-opencascadejs": "1.2.1",
         "tscircuit": "0.0.3313",
       },
@@ -488,7 +488,7 @@
 
     "rename-keys": ["rename-keys@1.2.0", "", {}, "sha512-U7XpAktpbSgHTRSNRrjKSrjYkZKuhUukfoBlXWXUExCAqhzh1TU3BDRAfJmarcl5voKS+pbKU9MvyLWKZ4UEEg=="],
 
-    "replicad": ["replicad@1.2.1", "", { "dependencies": { "@types/opentype.js": "^1.3.10", "flatbush": "^4.0.0", "opentype.js": "2.0.0" } }, "sha512-M8Bk9skveCqkRG7+R8fcA5WFHTDcmK3EeGKzU0/NbuU3lAAjeqt6fqV2cx4gSCEkAy10zUKUJY68CtZ/ZMRMhw=="],
+    "replicad": ["replicad@1.2.2", "", { "dependencies": { "@types/opentype.js": "^1.3.10", "flatbush": "^4.0.0", "opentype.js": "2.0.0" } }, "sha512-M/sPKWuwTw/hItR9A17vMrivgB0BfS0IqnFmlZoTw0bfBCtpLM3V7jBo0UhEFI6Ox1qic/7zym5B93vJn5G7qw=="],
 
     "replicad-opencascadejs": ["replicad-opencascadejs@1.2.1", "", {}, "sha512-nFWkL5+24JiN1sv5fLGhdQr3FKCOLR3PIBkeZJcLm37p4eraEtD7Jueo8dP2BoqClJwb9hTSkf2QMli3GVqhpg=="],
 
