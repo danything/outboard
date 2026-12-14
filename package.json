@@ -18,7 +18,7 @@
     "oxlint": "1.97.0",
     "replicad": "1.2.2",
     "replicad-opencascadejs": "1.2.1",
-    "tscircuit": "0.0.3348"
+    "tscircuit": "0.0.3349"
   },
   "overrides": {
     "css-what": "^8.1.0",
