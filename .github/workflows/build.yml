@@ -16,7 +16,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     # 手元と同じイメージで動かす (絵のスナップショットを 1 画素まで揃えるため)。bun fmt は 1.4.4 から
-    container: oven/bun:1.4.5
+    container: oven/bun:1.5.0
     steps:
       - uses: actions/checkout@v7
       - run: bun install --frozen-lockfile
@@ -70,7 +70,7 @@ jobs:
           kicad-cli pcb drc --refill-zones --severity-all --format json --units mm -o drc.json index.kicad_pcb
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.4.5
+          bun-version: 1.5.0
       - run: bun tools/kicad-drc.ts dist/index/kicad/drc.json
       - if: always()
         uses: actions/upload-artifact@v7
