@@ -1,10 +1,5 @@
-# 手元で動かすための環境。ホストに要るのは compose の使えるコンテナの道具だけ (Bun も Node も入れない)。
-#   docker compose up dev                 http://localhost:3020 で基板・回路図・3D を見る (保存すると描き直す)
-#   docker compose run --rm check         CI の build と同じ検査一式
-#   docker compose run --rm snapshots     __snapshots__ の絵を描き直す
-#   docker compose run --rm kicad-drc     check → KiCad の DRC → 判定 (CI の全部)
-# kicad-drc が先に動かした check と kicad-cli のコンテナは残る。消すのは docker compose --profile tools down
-# イメージの版は CI (.github/workflows/build.yml) と同じにしておく。上げるのは Renovate (両方を 1 つの PR で上げる)。
+# 手元で動かすための環境 (使い方は README)。kicad-drc が残した check と kicad-cli のコンテナは docker compose --profile tools down で消す。
+# イメージの版は CI (.github/workflows/build.yml) と同じにしておく (Renovate が両方を 1 つの PR で上げる)。
 name: outboard
 
 x-bun: &bun

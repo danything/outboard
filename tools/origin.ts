@@ -22,7 +22,7 @@ export interface BuiltPad {
   h: number;
 }
 
-interface LocalPad extends BuiltPad {}
+type LocalPad = BuiltPad;
 
 const TOLERANCE = 1e-3;
 
