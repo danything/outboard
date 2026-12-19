@@ -91,7 +91,7 @@ bun run check      # 型検査 (bun check)・テスト (bun test)・自前の検
 bun run snapshot   # __snapshots__ の絵と同じか。変えたときは bun run snapshot --update
 bun run fab        # dist/fab/ に製造用のファイル一式
 bun run case       # dist/case/ にケース (皿・ふた・ハッチ) の STL と STEP、絵 (先に build)
-bun run lint       # oxlint と bun fmt --check。直すときは bun run format
+bun run lint       # bun lint (.oxlintrc.json を読む) と bun fmt --check。直すときは bun run format
 ```
 
 - 版は全部固定してある (tscircuit は 0.0.x が 1 日に何度も出る)。上げるのは Renovate
