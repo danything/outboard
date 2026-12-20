@@ -18,7 +18,7 @@ jobs:
     # 手元と同じイメージで動かす (絵のスナップショットを 1 画素まで揃えるため)。bun fmt は 1.4.4 から
     container: oven/bun:1.5.0
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - run: bun install --frozen-lockfile
       - run: bun run lint
       # circuit.json・絵・KiCad の基板・見るためのページ (dist/)。外の部品検索は切ってある (package.json)
@@ -28,7 +28,7 @@ jobs:
       # リポジトリに入っている絵 (__snapshots__) と同じ絵が出ること
       - run: bun run snapshot
       - if: failure()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: snapshot-diff
           path: __snapshots__
@@ -37,17 +37,17 @@ jobs:
       - run: cp tools/outboard.kicad_dru dist/index/kicad/index.kicad_dru
       # ケース (皿・ふた・ハッチ) の STL・STEP と絵 (dist/case/)。site にも入り、Pages の case/ に出る
       - run: bun run case
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: fab
           path: dist/fab
           if-no-files-found: error
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: case
           path: dist/case
           if-no-files-found: error
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: site
           path: dist
@@ -60,20 +60,20 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/download-artifact@v8
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           name: site
           path: dist
       - run: >-
           docker run --rm --user 0 -v "$PWD/dist/index/kicad:/w" -w /w "$KICAD_IMAGE"
           kicad-cli pcb drc --refill-zones --severity-all --format json --units mm -o drc.json index.kicad_pcb
-      - uses: oven-sh/setup-bun@v2
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2
         with:
           bun-version: 1.5.0
       - run: bun tools/kicad-drc.ts dist/index/kicad/drc.json
       - if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: kicad-drc
           path: dist/index/kicad/drc.json
