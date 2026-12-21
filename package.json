@@ -14,10 +14,10 @@
   "devDependencies": {
     "@types/bun": "1.5.0",
     "@types/react": "19.3.4",
-    "circuit-json": "0.0.571",
+    "circuit-json": "0.0.574",
     "replicad": "1.2.2",
     "replicad-opencascadejs": "1.2.1",
-    "tscircuit": "0.0.3350"
+    "tscircuit": "0.0.3379"
   },
   "overrides": {
     "css-what": "^8.1.0",
