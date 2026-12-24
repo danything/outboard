@@ -20,7 +20,7 @@
     "tscircuit": "0.0.3379"
   },
   "overrides": {
-    "css-what": "^8.1.0",
+    "css-select": "^7.0.0",
     "react-router-dom": "^7.18.8"
   }
 }
